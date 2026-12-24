@@ -30,7 +30,7 @@ hostile-input territory and harden the environment too.
 
 ## Reporting
 
-See [SECURITY.md](../SECURITY.md) — disclosures go to `opensource@simtabi.com`.
+See [SECURITY.md](../SECURITY.md) — disclosures go to `security@simtabi.com`.
 
 ---
 
